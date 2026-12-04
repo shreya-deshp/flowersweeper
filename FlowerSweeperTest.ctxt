@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=FlowerSweeperTest
+comment0.text=\r\n\ \ Testing\ Jeroo\ actions\r\n\ \ Virginia\ Tech\ Honor\ Code\ Pledge\:\r\n\ \r\n\ \ As\ a\ Hokie,\ I\ will\ conduct\ myself\ with\ honor\ and\ integrity\ at\ all\ times.\r\n\ \ I\ will\ not\ lie,\ cheat,\ or\ steal,\ nor\ will\ I\ accept\ the\ actions\ of\ those\r\n\ \ who\ do\r\n\ \ \r\n\ \ @author\ Shreya\ Deshpande\ (shreyad@vt.edu)\r\n\ \ @version\ (2026.09.15)\r\n
+comment1.params=
+comment1.target=void\ testInitialState()
+comment1.text=\r\n\ Test\ that\ a\ fresh\ FlowerSweeper\ begins\ facing\ East\ with\ 0\ flowers.\r\n
+comment2.params=
+comment2.target=void\ testSweepFirstRow()
+comment2.text=\r\n\ Test\ that\ sweeping\ a\ clear\ first\ row\ moves\ the\ Jeroo\ from\ (1,\ 1)\ to\ (10,\ 1).\r\n
+comment3.params=
+comment3.target=void\ testSweepRowEmpty()
+comment4.params=
+comment4.target=void\ testSweepRowWithFlowers()
+comment5.params=
+comment5.target=void\ testSweepRowWestbound()
+numComments=6

@@ -1,0 +1,17 @@
+#BlueJ class context
+comment0.target=FlowerSweeper
+comment0.text=\r\n\ \ Make\ Jeroo\ move\ across\ map\r\n\ \ Virginia\ Tech\ Honor\ Code\ Pledge\:\r\n\ \r\n\ \ As\ a\ Hokie,\ I\ will\ conduct\ myself\ with\ honor\ and\ integrity\ at\ all\ times.\r\n\ \ I\ will\ not\ lie,\ cheat,\ or\ steal,\ nor\ will\ I\ accept\ the\ actions\ of\ those\r\n\ \ who\ do.\r\n\ \ @author\ Shreya\ Deshpande\ (shreyad@vt.edu)\r\n\ \ @version\ (2026.09.15)\r\n
+comment1.params=
+comment1.target=FlowerSweeper()
+comment1.text=\r\n\ Initializes\ a\ newly\ created\ FlowerSweeper\ object.\r\n
+comment2.params=
+comment2.target=void\ collectFlowers()
+comment3.params=
+comment3.target=void\ sweepRow()
+comment4.params=
+comment4.target=void\ turnEast()
+comment5.params=
+comment5.target=void\ turnWest()
+comment6.params=
+comment6.target=void\ pickFlowerIfPresent()
+numComments=7

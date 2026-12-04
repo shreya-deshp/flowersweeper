@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=FlowerIsland
+comment0.text=\r\n\ \ Serves\ as\ the\ world\ where\ your\ FlowerSweeper\ will\ collect\ flowers.\r\n\r\n\ \ @author\ your\ name\ (your-pid)\r\n\ \ @version\ (place\ the\ date\ here,\ in\ this\ format\:\ yyyy.mm.dd)\r\n
+comment1.params=
+comment1.target=FlowerIsland()
+comment1.text=\r\n\ Initializes\ a\ newly\ created\ FlowerIslandBase\ object\ with\r\n\ flowers\ in\ random\ positions.\r\n
+comment2.params=full
+comment2.target=FlowerIsland(boolean)
+comment2.text=\r\n\ Initializes\ a\ newly\ created\ FlowerIslandBase\ object\ that\r\n\ is\ either\ completely\ empty\ or\ full\ of\ flowers.\r\n\ @param\ full\ If\ true,\ fill\ the\ island\ with\ flowers,\ otherwise\r\n\ \ \ \ \ \ \ \ \ \ \ \ \ leave\ the\ island\ empty.\r\n
+comment3.params=
+comment3.target=void\ myProgram()
+comment3.text=\r\n\ Steps\ to\ execute\ when\ "Run"\ is\ pressed.\r\n
+numComments=4
